@@ -7,14 +7,6 @@ description: "嵌入式C开发规范，面向LVGL+STM32 HAL+FreeRTOS固件项目
 
 本skill用于指导LVGL + STM32 HAL + FreeRTOS固件项目的代码开发，确保代码质量、框架一致性和可维护性。
 
-## 必须联动执行的 Skill
-
-**每次执行本 Skill 时，必须同时执行以下两个 Skill，不得跳过：**
-
-1. [`项目约束`](../项目约束/SKILL.md)：先检查 `components/ui_common` 是否有可复用的组件、字体、颜色、样式和渲染能力；只有确认不存在可复用能力时，才允许新增绘制逻辑。
-2. [`lvgl-约束及其参考`](../lvgl-约束及其参考/SKILL.md)：遵循当前项目的 LVGL API、UI 编码规范和参考实现。
-
-执行顺序：先执行 `项目约束` 和 `lvgl-约束及其参考`，再按本 Skill 的流程进行分析、修改和复核。
 
 ## 核心原则
 
